@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-04T13:16:02.428507+00:00",
+  "updated_at": "2026-12-05T13:16:02.776488+00:00",
   "totals": {
-    "total_videos": 13,
-    "total_views": 4885,
-    "total_likes": 85,
-    "total_comments": 22
+    "total_videos": 14,
+    "total_views": 5406,
+    "total_likes": 91,
+    "total_comments": 24
   },
   "best_pillar": "circular_logic_trap",
   "avg_by_pillar": {
-    "circular_logic_trap": 673.1666666666666,
+    "circular_logic_trap": 668.7142857142857,
     "unhinged_ai_therapist": 56.5,
     "petty_bestie_argument": 348.0,
     "savage_bad_jokes": 0.0,
-    "petty_revenge_twist": 535.6666666666666
+    "petty_revenge_twist": 536.0
   }
 }
