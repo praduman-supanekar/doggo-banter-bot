@@ -1,34 +1,47 @@
 {
-  "schema_version": "6.0.0-radar-bridge",
-  "updated_utc": "2026-12-05T11:00:55Z",
+  "schema_version": "6.0.1-repetition-guard",
+  "updated_utc": "2026-12-06T11:00:52Z",
   "channel": "DoggoLogic",
   "confidence": 0.5,
   "confidence_reason": "very small sample (<3 videos)",
   "latest_verdict": "NORMAL",
-  "latest_views": 104,
-  "avg_views": 5259.0,
+  "latest_views": 730,
+  "avg_views": 5925.0,
   "winner_hooks": [],
-  "avoid_lessons": [],
+  "avoid_lessons": [
+    "AUTO-BAN REPEATED TITLES: Do NOT reuse Choose Money or Friends? 🤔; When “I forgive you” Gets Even Savage 😈; When ‘I forgive you’ Gets Savage 😈 | patterns: choose money or"
+  ],
   "radar_opportunity": {
     "niche_label": "Funny Dog Banter & Pet POV",
-    "recommended_angle": "Lord Dogity",
+    "recommended_angle": "STRICT DO-NOT-REPEAT BAN (Choose Money or Friends? 🤔; When “I forgive you” Gets Even Savage 😈; When ‘I forgive you’ Gets Savage 😈 | patterns: choo). Lord Dogity",
     "top_outliers": [
       {
         "title": "Lord Dogity",
-        "views": 1458682,
-        "views_per_hour": 1662.1,
-        "outlier_multiplier": 7.58,
+        "views": 1491619,
+        "views_per_hour": 1654.4,
+        "outlier_multiplier": 7.68,
         "source_handle": "@RapidLiquid"
       },
       {
         "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-        "views": 1435016,
-        "views_per_hour": 5061.8,
-        "outlier_multiplier": 7.46,
+        "views": 1444327,
+        "views_per_hour": 4697.0,
+        "outlier_multiplier": 7.44,
         "source_handle": "@TuckerBudzyn"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
+  },
+  "repetition_guard": {
+    "status": "CRITICAL",
+    "banned_titles": [
+      "Choose Money or Friends? 🤔",
+      "When “I forgive you” Gets Even Savage 😈",
+      "When ‘I forgive you’ Gets Savage 😈"
+    ],
+    "avoid_patterns": [
+      "choose money or"
+    ]
   },
   "phase2_rules": [
     "Open with 0-2.5s Four-S curiosity hook",
