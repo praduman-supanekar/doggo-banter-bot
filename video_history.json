@@ -224,10 +224,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 969,
+    "views": 968,
     "likes": 16,
     "comments": 1,
-    "score": 1186,
+    "score": 1185,
     "part2_done": true
   },
   {
@@ -244,10 +244,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 771,
-    "likes": 12,
+    "views": 791,
+    "likes": 13,
     "comments": 2,
-    "score": 965
+    "score": 997
   },
   {
     "video_id": "AOVVE2L0nTc",
@@ -263,10 +263,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 246,
+    "views": 251,
     "likes": 5,
     "comments": 1,
-    "score": 331
+    "score": 336
   },
   {
     "video_id": "it9LM0DqSSQ",
@@ -282,10 +282,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 822,
-    "likes": 17,
+    "views": 896,
+    "likes": 19,
     "comments": 1,
-    "score": 1051
+    "score": 1149
   },
   {
     "video_id": "WNj9GeYePyE",
@@ -294,6 +294,25 @@
     "title": "When you steal fries AND leave the box 😤 #Shorts",
     "pillar": "petty_bestie_argument",
     "uploaded_at": "2026-12-06T13:30:54.052514+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 686,
+    "likes": 12,
+    "comments": 1,
+    "score": 855
+  },
+  {
+    "video_id": "KNff9tzFsA8",
+    "url": "https://www.youtube.com/shorts/KNff9tzFsA8",
+    "topic": "are-you-mad-15-times",
+    "title": "15 “Are you mad?” traps 😂 #Shorts",
+    "pillar": "circular_logic_trap",
+    "uploaded_at": "2026-12-07T13:30:04.253655+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,
