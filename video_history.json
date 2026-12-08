@@ -244,10 +244,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 791,
+    "views": 855,
     "likes": 13,
     "comments": 2,
-    "score": 997
+    "score": 1061
   },
   {
     "video_id": "AOVVE2L0nTc",
@@ -282,10 +282,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 896,
+    "views": 909,
     "likes": 19,
     "comments": 1,
-    "score": 1149
+    "score": 1162
   },
   {
     "video_id": "WNj9GeYePyE",
@@ -301,10 +301,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 686,
-    "likes": 12,
+    "views": 857,
+    "likes": 15,
     "comments": 1,
-    "score": 855
+    "score": 1062
   },
   {
     "video_id": "KNff9tzFsA8",
@@ -313,6 +313,25 @@
     "title": "15 “Are you mad?” traps 😂 #Shorts",
     "pillar": "circular_logic_trap",
     "uploaded_at": "2026-12-07T13:30:04.253655+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 323,
+    "likes": 3,
+    "comments": 1,
+    "score": 384
+  },
+  {
+    "video_id": "hLzcZM4CCRw",
+    "url": "https://www.youtube.com/shorts/hLzcZM4CCRw",
+    "topic": "thumbs_up_text_trap",
+    "title": "When a 👍 is the ONLY Reply 😂 #Shorts",
+    "pillar": "circular_logic_trap",
+    "uploaded_at": "2026-12-08T13:30:30.357174+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,
