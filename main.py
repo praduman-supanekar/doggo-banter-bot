@@ -1,12 +1,4 @@
-"""@DoggoLogic v2 — Full-Brain Parity with @PanchamDocs:
-1. Auto-Reply Comments + Viewer Idea Mining
-2. YouTube Performance Analytics + 80/20 Winner Pillar + Viral Part-2 Trigger
-3. AI Channel CEO Agent (7d Title Rewrite + 14d Flop Cleanup)
-4. Live USA Trends + Comedy Viral SEO Tags & Hashtags Agent
-5. Dedicated Agent 1 (Comedy Flaw Hunter) + Agent 2 (Comedy Flaw Fixer)
-6. Strict Stage Managers + Best-Candidate Publish Guarantee + Forever Visual Memory
-7. Instant Unlisted Telegram Preview -> 12m HD Check -> Public + Final Telegram Report
-"""
+"""@DoggoLogic v3 — Anti-Repetition + Anti-AI-Slop Real-Dog Comedy Banter Factory."""
 
 from __future__ import annotations
 
@@ -19,6 +11,8 @@ from pathlib import Path
 from typing import Any
 
 from src.analyze_performance import analyze_channel_performance, load_history, save_history
+from src.anti_repetition import load_ceo_directives, sanitize_title, validate_comedy_candidate
+from src.anti_slop_engine import choose_voice_pair, inspect_frames_with_gemini_vision
 from src.channel_ceo_agent import run_ceo_channel_audit
 from src.fetch_trending import fetch_usa_comedy_trends, optimize_comedy_seo
 from src.flaw_hunter_fixer_agents import run_comedy_hunter_and_fixer
@@ -30,13 +24,11 @@ from src.render_video import render_banter_video
 from src.reply_comments import auto_reply_recent_comments
 from src.stage_managers import review_audio_stage, review_dialogue_stage, review_final_video_stage
 from src.upload_youtube import get_authenticated_service, upload_short
-from src.viral_growth_agent import optimize_viral_triggers
 from src.utils import atomic_write_json, cleanup_temp_outputs, get_logger, safe_read_json
+from src.viral_growth_agent import optimize_viral_triggers
 from src.visual_evolution_agents import evolve_visual_memory_after_run
 
 logger = get_logger("main")
-
-
 
 
 def _post_first_engagement_comment(video_id: str, comment_text: str) -> None:
@@ -53,8 +45,45 @@ def _post_first_engagement_comment(video_id: str, comment_text: str) -> None:
         logger.warning("First comment skipped: %s", exc)
 
 
+def _generate_unique_comedy_script(
+    used_topics: list[str],
+    history: list[dict[str, Any]],
+    preferred_pillar: str | None,
+    feedback: str,
+    directives: dict[str, Any],
+    max_script_retries: int = 3,
+) -> dict[str, Any]:
+    """3x fast pre-render anti-repetition loop before spending any TTS or Remotion quota."""
+    banned_stories: list[str] = []
+    excluded_pillars: set[str] = set()
+    last_meta: dict[str, Any] | None = None
+    for idx in range(1, max_script_retries + 1):
+        cand = generate_comedy_dialogue(
+            used_topics=used_topics,
+            pillar=preferred_pillar if idx == 1 else None,
+            feedback=feedback,
+            history=history,
+            ceo_directives=directives,
+            banned_stories=banned_stories,
+            exclude_pillars=excluded_pillars,
+        )
+        cand["title"] = sanitize_title(cand.get("title", ""))
+        ok, reason = validate_comedy_candidate(cand, history=history, used_topics=used_topics, directives=directives)
+        last_meta = cand
+        if ok:
+            logger.info("Anti-repetition gate PASSED on script try %d/%d: %s", idx, max_script_retries, cand["title"])
+            return cand
+        logger.warning("Anti-repetition gate REJECTED script try %d/%d (%s): %s", idx, max_script_retries, reason, cand.get("title"))
+        banned_stories.append(f"{cand.get('title')} ({reason})")
+        if reason.startswith("burned_joke:") and cand.get("pillar"):
+            excluded_pillars.add(str(cand["pillar"]))
+    if last_meta is None:
+        raise RuntimeError("Failed to generate comedy dialogue.")
+    return last_meta
+
+
 def main() -> None:
-    parser = argparse.ArgumentParser(description="USA Doggo Comedy Banter Factory v2 (Full-Brain)")
+    parser = argparse.ArgumentParser(description="USA Doggo Comedy Banter Factory v3 (Anti-Slop)")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--config", default="config.json")
     args = parser.parse_args()
@@ -71,6 +100,7 @@ def main() -> None:
     trending_ideas_path = root / "trending_ideas.json"
     out_dir = root / "output"
     out_dir.mkdir(parents=True, exist_ok=True)
+    directives = load_ceo_directives(root)
 
     qc_cfg = config.get("quality_manager", {})
     max_attempts = int(os.environ.get("MAX_QC_ATTEMPTS", str(qc_cfg.get("max_attempts", 2))))
@@ -89,7 +119,7 @@ def main() -> None:
         )
 
         stage = "analytics_and_ceo"
-        logger.info("[2/7] Running YouTube Analytics (80/20 Growth) + AI Channel CEO Agent...")
+        logger.info("[2/7] Running YouTube Analytics + AI Channel CEO Agent...")
         strategy = analyze_channel_performance(
             history_path=history_path,
             report_path=report_path,
@@ -109,12 +139,14 @@ def main() -> None:
         used_topics = load_used_topics(used_topics_path)
         chosen_pillar = strategy["chosen_type"]
         part2_target = strategy["part2_target"]
+        voice_pair = choose_voice_pair(live_hist)
 
         manager_feedback = ""
         approved_meta = None
         approved_video: Path | None = None
         final_scores: dict[str, float] = {}
         best_candidate: dict[str, Any] | None = None
+        vision_report: dict[str, Any] = {"status": "skipped", "slop_risk": "unknown"}
 
         for attempt in range(1, max_attempts + 1):
             if attempt > 1:
@@ -123,19 +155,14 @@ def main() -> None:
             combined_fb = f"{strategy['feedback_text']}\n{trending_context}\n{manager_feedback}".strip()
 
             stage = f"comedy_script_a{attempt}"
-            meta = generate_comedy_dialogue(used_topics=used_topics, pillar=chosen_pillar, feedback=combined_fb)
-            # Pre-render duplicate check: if topic/title already exists, auto-regenerate on a DIFFERENT pillar & topic!
-            past_keys = {str(x).strip().lower() for x in used_topics} | {
-                str(v.get("topic", "")).strip().lower() for v in live_hist[-40:]
-            } | {str(v.get("title", "")).strip().lower() for v in live_hist[-40:]}
-            if (
-                str(meta.get("topic", "")).strip().lower() in past_keys
-                or str(meta.get("title", "")).strip().lower() in past_keys
-            ) and attempt < max_attempts:
-                logger.warning("Duplicate comedy topic/title '%s' caught BEFORE render — auto-regenerating fresh topic!", meta.get("title"))
-                chosen_pillar = None  # Force a different comedy pillar on retry!
-                manager_feedback = f"DUPLICATE REJECTED: NEVER reuse '{meta.get('topic')}' or '{meta.get('title')}'. Write a 100% DIFFERENT funny topic!"
-                continue
+            meta = _generate_unique_comedy_script(
+                used_topics=used_topics,
+                history=live_hist,
+                preferred_pillar=chosen_pillar if attempt == 1 else None,
+                feedback=combined_fb,
+                directives=directives,
+                max_script_retries=3,
+            )
 
             hf = run_comedy_hunter_and_fixer(meta, min_score=min_score)
             m1 = review_dialogue_stage(meta)
@@ -154,12 +181,12 @@ def main() -> None:
                 lines=meta["lines"],
                 mp3_path=mp3_path,
                 timeline_json_path=tl_path,
-                voice_a=config.get("voice_a", "en-US-AvaMultilingualNeural"),
-                voice_a_rate=config.get("voice_a_rate", "+10%"),
-                voice_a_pitch=config.get("voice_a_pitch", "+8Hz"),
-                voice_b=config.get("voice_b", "en-US-BrianMultilingualNeural"),
-                voice_b_rate=config.get("voice_b_rate", "+8%"),
-                voice_b_pitch=config.get("voice_b_pitch", "+4Hz"),
+                voice_a=voice_pair["voice_a"],
+                voice_a_rate=voice_pair["voice_a_rate"],
+                voice_a_pitch=voice_pair["voice_a_pitch"],
+                voice_b=voice_pair["voice_b"],
+                voice_b_rate=voice_pair["voice_b_rate"],
+                voice_b_pitch=voice_pair["voice_b_pitch"],
             )
             m2 = review_audio_stage(mp3_path, timeline)
             logger.info("MANAGER 2 (Dual Audio): approved=%s | %.1f/10 | %s", m2["approved"], m2["score"], m2["summary"])
@@ -178,6 +205,10 @@ def main() -> None:
                 bgm_volume=float(vcfg.get("bgm_volume", 0.14)),
                 gl_renderer=str(vcfg.get("gl_renderer", "swangle")),
             )
+
+            art_dir = root / "remotion" / "public" / "art"
+            sample_dogs = sorted(art_dir.glob("real_*.jpg"))[:2]
+            vision_report = inspect_frames_with_gemini_vision(sample_dogs, title=meta["title"])
 
             rendered_lines = safe_read_json(root / "remotion" / "render_props.json", {}).get("lines", [])
             m3 = review_final_video_stage(mp4_path, rendered_lines)
@@ -206,9 +237,10 @@ def main() -> None:
         stage = "usa_comedy_seo"
         logger.info("[5b/7] USA Comedy SEO Agent optimizing Title, 15 Tags & 12 Hashtags...")
         approved_meta = optimize_comedy_seo(approved_meta, trending_context=trending_context)
+        approved_meta["title"] = sanitize_title(approved_meta.get("title", ""))
 
         if args.dry_run:
-            logger.info("[6/7] Dry-run complete -> %s (%s)", approved_video.name, final_scores)
+            logger.info("[6/7] Dry-run complete -> %s (%s, voice=%s, vision=%s)", approved_video.name, final_scores, voice_pair["id"], vision_report.get("slop_risk"))
             cleanup_temp_outputs(out_dir, keep_latest=2)
             return
 
@@ -245,6 +277,8 @@ def main() -> None:
                 "topic": approved_meta["topic"],
                 "title": approved_meta["title"],
                 "pillar": approved_meta.get("pillar", chosen_pillar),
+                "voice_pair": voice_pair["id"],
+                "vision_slop_risk": vision_report.get("slop_risk", "unknown"),
                 "uploaded_at": datetime.now(timezone.utc).isoformat(),
                 "privacy_status": result.get("privacy_status", "public"),
                 "manager_scores": final_scores,
@@ -255,13 +289,13 @@ def main() -> None:
                 "score": 0,
             }
         )
-        save_history(history_path, history)
+        save_history(history_path, history[-200:])
 
         stage = "telegram_report"
         avg_s = round(sum(final_scores.values()) / max(1, len(final_scores)), 1)
         send_telegram_report(
-            title=f"[DOGGO {avg_s}/10] {approved_meta['title']}",
-            topic=f"[{approved_meta.get('pillar')}] {approved_meta['topic']} | {ceo_res['summary']}",
+            title=f"[DOGGO v3 {avg_s}/10] {approved_meta['title']}",
+            topic=f"[{approved_meta.get('pillar')}|{voice_pair['id']}|QA:{vision_report.get('slop_risk')}] {approved_meta['topic']}",
             url=result.get("url", ""),
             hook_style=strategy["chosen_hook"],
             is_part2=bool(part2_target),
