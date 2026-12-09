@@ -1,12 +1,12 @@
 {
   "schema_version": "6.0.1-repetition-guard",
-  "updated_utc": "2026-12-08T11:00:59Z",
+  "updated_utc": "2026-12-09T11:01:08Z",
   "channel": "DoggoLogic",
   "confidence": 0.5,
   "confidence_reason": "very small sample (<3 videos)",
   "latest_verdict": "NORMAL",
-  "latest_views": 323,
-  "avg_views": 7571.0,
+  "latest_views": 243,
+  "avg_views": 8017.0,
   "winner_hooks": [],
   "avoid_lessons": [
     "AUTO-BAN REPEATED TITLES: Do NOT reuse Choose Money or Friends? 🤔; When “I forgive you” Gets Even Savage 😈; When ‘I forgive you’ Gets Savage 😈 | patterns: choose money or",
@@ -18,16 +18,16 @@
     "top_outliers": [
       {
         "title": "Lord Dogity",
-        "views": 1534477,
-        "views_per_hour": 1615.9,
-        "outlier_multiplier": 7.73,
+        "views": 1547198,
+        "views_per_hour": 1589.2,
+        "outlier_multiplier": 7.72,
         "source_handle": "@RapidLiquid"
       },
       {
         "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-        "views": 1461192,
-        "views_per_hour": 4110.2,
-        "outlier_multiplier": 7.36,
+        "views": 1472586,
+        "views_per_hour": 3880.3,
+        "outlier_multiplier": 7.35,
         "source_handle": "@TuckerBudzyn"
       }
     ],
@@ -44,7 +44,7 @@
       "secret",
       "mindblowing"
     ],
-    "single_biggest_fix": "HOOK: Weakest=CURIOSITY (41/100)"
+    "single_biggest_fix": "HOOK: Weakest=STAKES (32/100)"
   },
   "repetition_guard": {
     "status": "WARN",
