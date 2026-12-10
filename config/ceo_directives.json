@@ -1,63 +1,50 @@
 {
-  "schema_version": "6.0.1-repetition-guard",
-  "updated_utc": "2026-12-09T11:01:08Z",
+  "schema_version": "6.1.0-antislop-bridge",
+  "updated_utc": "2026-12-10T11:01:05Z",
   "channel": "DoggoLogic",
-  "confidence": 0.5,
-  "confidence_reason": "very small sample (<3 videos)",
+  "confidence": 0.9,
+  "confidence_reason": "17 videos baseline",
   "latest_verdict": "NORMAL",
-  "latest_views": 243,
-  "avg_views": 8017.0,
+  "slop_risk": "HIGH",
+  "latest_views": 215,
+  "avg_views": 486.1,
+  "banned_topics": [
+    "choose",
+    "money"
+  ],
   "winner_hooks": [],
   "avoid_lessons": [
     "AUTO-BAN REPEATED TITLES: Do NOT reuse Choose Money or Friends? 🤔; When “I forgive you” Gets Even Savage 😈; When ‘I forgive you’ Gets Savage 😈 | patterns: choose money or",
-    "AUTO-BAN REPEATED TITLES: Do NOT reuse Choose Money or Friends? 🤔 | patterns: choose money or"
+    "AUTO-BAN REPEATED TITLES: Do NOT reuse Choose Money or Friends? 🤔 | patterns: choose money or",
+    "CEO Watchdog: Stop repeating overused terms (choose, money) seen in >=3 of last 10 uploads.",
+    "CEO Watchdog: 2 near-duplicate title pairs detected — rotate pillar, hook structure & visual style."
   ],
+  "radar_hint": "Lord Dogity",
   "radar_opportunity": {
     "niche_label": "Funny Dog Banter & Pet POV",
-    "recommended_angle": "STRICT DO-NOT-REPEAT BAN (Choose Money or Friends? 🤔 | patterns: choose money or). Lord Dogity",
+    "recommended_angle": "Lord Dogity",
     "top_outliers": [
       {
         "title": "Lord Dogity",
-        "views": 1547198,
-        "views_per_hour": 1589.2,
-        "outlier_multiplier": 7.72,
+        "views": 1556336,
+        "views_per_hour": 1560.1,
+        "outlier_multiplier": 7.7,
         "source_handle": "@RapidLiquid"
       },
       {
         "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-        "views": 1472586,
-        "views_per_hour": 3880.3,
-        "outlier_multiplier": 7.35,
+        "views": 1480338,
+        "views_per_hour": 3668.7,
+        "outlier_multiplier": 7.32,
         "source_handle": "@TuckerBudzyn"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
   },
-  "packaging_rules": {
-    "mobile_title_max_chars": 42,
-    "banned_vague_words": [
-      "amazing",
-      "incredible",
-      "insane",
-      "crazy",
-      "ultimate",
-      "secret",
-      "mindblowing"
-    ],
-    "single_biggest_fix": "HOOK: Weakest=STAKES (32/100)"
-  },
-  "repetition_guard": {
-    "status": "WARN",
-    "banned_titles": [
-      "Choose Money or Friends? 🤔"
-    ],
-    "avoid_patterns": [
-      "choose money or"
-    ]
-  },
   "phase2_rules": [
     "Open with 0-2.5s Four-S curiosity hook",
     "Trigger visual punch-in at 3.0s and rehook at 20s",
-    "End with seamless loop or polarizing 1-line CTA"
+    "End with seamless loop or polarizing 1-line CTA",
+    "Rotate pillar, visual style, and voice every upload — zero consecutive repeats"
   ]
 }
