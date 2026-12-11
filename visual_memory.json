@@ -1,5 +1,5 @@
 {
-  "generation": 21,
+  "generation": 22,
   "history": [
     {
       "gen": 2,
@@ -140,6 +140,13 @@
       "score": 8.8,
       "note": "Passed baseline comedy check.",
       "at": "2026-12-10T13:18:40.831966+00:00"
+    },
+    {
+      "gen": 22,
+      "topic": "left-on-read-4-minutes-drama",
+      "score": 8.8,
+      "note": "Passed baseline comedy check.",
+      "at": "2026-12-11T13:17:45.736297+00:00"
     }
   ]
 }

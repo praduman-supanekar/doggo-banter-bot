@@ -148,10 +148,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 211,
+    "views": 212,
     "likes": 5,
     "comments": 2,
-    "score": 321
+    "score": 322
   },
   {
     "video_id": "D0CgBmAB83k",
@@ -359,10 +359,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 215,
-    "likes": 2,
+    "views": 371,
+    "likes": 5,
     "comments": 1,
-    "score": 264
+    "score": 456
   },
   {
     "video_id": "osTN0c4xWtI",
@@ -373,6 +373,27 @@
     "voice_pair": "aria_eric_sarcastic",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-10T13:30:51.202665+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 340,
+    "likes": 1,
+    "comments": 1,
+    "score": 377
+  },
+  {
+    "video_id": "yzA9XwBG0tI",
+    "url": "https://www.youtube.com/shorts/yzA9XwBG0tI",
+    "topic": "left-on-read-4-minutes-drama",
+    "title": "When 4‑minute Read Triggers Courtroom Drama 😂 #Shorts",
+    "pillar": "petty_bestie_argument",
+    "voice_pair": "jenny_guy_snappy",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-11T13:29:56.323957+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,
