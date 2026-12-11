@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-10T11:01:05Z",
+  "updated_utc": "2026-12-11T11:01:22Z",
   "channel": "DoggoLogic",
   "confidence": 0.9,
-  "confidence_reason": "17 videos baseline",
+  "confidence_reason": "18 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "HIGH",
-  "latest_views": 215,
-  "avg_views": 486.1,
+  "latest_views": 280,
+  "avg_views": 472.7,
   "banned_topics": [
     "choose",
     "money"
@@ -17,26 +17,27 @@
     "AUTO-BAN REPEATED TITLES: Do NOT reuse Choose Money or Friends? 🤔; When “I forgive you” Gets Even Savage 😈; When ‘I forgive you’ Gets Savage 😈 | patterns: choose money or",
     "AUTO-BAN REPEATED TITLES: Do NOT reuse Choose Money or Friends? 🤔 | patterns: choose money or",
     "CEO Watchdog: Stop repeating overused terms (choose, money) seen in >=3 of last 10 uploads.",
-    "CEO Watchdog: 2 near-duplicate title pairs detected — rotate pillar, hook structure & visual style."
+    "CEO Watchdog: 2 near-duplicate title pairs detected — rotate pillar, hook structure & visual style.",
+    "CEO Watchdog: Stop repeating overused terms (money, choose) seen in >=3 of last 10 uploads."
   ],
-  "radar_hint": "Lord Dogity",
+  "radar_hint": "🔱Shivling Making with clay #harharmahadev 🙏🏻 #creativeclayideas",
   "radar_opportunity": {
     "niche_label": "Funny Dog Banter & Pet POV",
-    "recommended_angle": "Lord Dogity",
+    "recommended_angle": "🔱Shivling Making with clay #harharmahadev 🙏🏻 #creativeclayideas",
     "top_outliers": [
       {
-        "title": "Lord Dogity",
-        "views": 1556336,
-        "views_per_hour": 1560.1,
-        "outlier_multiplier": 7.7,
-        "source_handle": "@RapidLiquid"
+        "title": "🔱Shivling Making with clay #harharmahadev 🙏🏻 #creativeclayideas",
+        "views": 8542554,
+        "views_per_hour": 51930.4,
+        "outlier_multiplier": 66.41,
+        "source_handle": "UCYzJKRVV222CExEZ-6--dqw"
       },
       {
-        "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-        "views": 1480338,
-        "views_per_hour": 3668.7,
-        "outlier_multiplier": 7.32,
-        "source_handle": "@TuckerBudzyn"
+        "title": "🔱Shivling Making with clay #harharmahadev 🙏🏻 #creativeclayideas",
+        "views": 1933802,
+        "views_per_hour": 7423.4,
+        "outlier_multiplier": 15.03,
+        "source_handle": "UCYzJKRVV222CExEZ-6--dqw"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
