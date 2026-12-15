@@ -381,10 +381,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 562,
+    "views": 561,
     "likes": 2,
     "comments": 1,
-    "score": 611
+    "score": 610
   },
   {
     "video_id": "yzA9XwBG0tI",
@@ -423,10 +423,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 1010,
+    "views": 1013,
     "likes": 23,
     "comments": 1,
-    "score": 1311,
+    "score": 1314,
     "part2_done": true
   },
   {
@@ -445,10 +445,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 219,
-    "likes": 4,
+    "views": 588,
+    "likes": 10,
     "comments": 1,
-    "score": 292
+    "score": 733
   },
   {
     "video_id": "vL67FUyujlQ",
@@ -459,6 +459,27 @@
     "voice_pair": "jenny_guy_snappy",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-14T13:30:18.405595+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 100,
+    "likes": 1,
+    "comments": 1,
+    "score": 137
+  },
+  {
+    "video_id": "vJwnMnVwFFc",
+    "url": "https://www.youtube.com/shorts/vJwnMnVwFFc",
+    "topic": "shotgun-or-snooze-trap",
+    "title": "Shotgun or Snooze? 🤔 #Shorts",
+    "pillar": "circular_logic_trap",
+    "voice_pair": "aria_eric_sarcastic",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-15T13:29:41.610414+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,

@@ -1,5 +1,5 @@
 {
-  "generation": 25,
+  "generation": 26,
   "history": [
     {
       "gen": 2,
@@ -168,6 +168,13 @@
       "score": 8.8,
       "note": "Passed baseline comedy check.",
       "at": "2026-12-14T13:18:08.138305+00:00"
+    },
+    {
+      "gen": 26,
+      "topic": "shotgun-or-snooze-trap",
+      "score": 8.8,
+      "note": "Passed baseline comedy check.",
+      "at": "2026-12-15T13:17:30.581225+00:00"
     }
   ]
 }
