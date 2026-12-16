@@ -224,10 +224,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 971,
+    "views": 972,
     "likes": 16,
     "comments": 1,
-    "score": 1188,
+    "score": 1189,
     "part2_done": true
   },
   {
@@ -381,10 +381,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 561,
+    "views": 560,
     "likes": 2,
     "comments": 1,
-    "score": 610
+    "score": 609
   },
   {
     "video_id": "yzA9XwBG0tI",
@@ -423,10 +423,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 1013,
+    "views": 1018,
     "likes": 23,
     "comments": 1,
-    "score": 1314,
+    "score": 1319,
     "part2_done": true
   },
   {
@@ -445,10 +445,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 588,
+    "views": 668,
     "likes": 10,
     "comments": 1,
-    "score": 733
+    "score": 813
   },
   {
     "video_id": "vL67FUyujlQ",
@@ -480,6 +480,27 @@
     "voice_pair": "aria_eric_sarcastic",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-15T13:29:41.610414+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 238,
+    "likes": 4,
+    "comments": 1,
+    "score": 311
+  },
+  {
+    "video_id": "FIiqdFQ0gYY",
+    "url": "https://www.youtube.com/shorts/FIiqdFQ0gYY",
+    "topic": "last-slice-cake-courtroom",
+    "title": "When the Last Cake Slice Becomes a Trial 🍰 #Shorts",
+    "pillar": "petty_bestie_argument",
+    "voice_pair": "ava_brian_classic",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-16T13:31:36.822762+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,

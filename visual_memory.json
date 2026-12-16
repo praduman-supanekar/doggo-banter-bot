@@ -1,5 +1,5 @@
 {
-  "generation": 26,
+  "generation": 27,
   "history": [
     {
       "gen": 2,
@@ -175,6 +175,13 @@
       "score": 8.8,
       "note": "Passed baseline comedy check.",
       "at": "2026-12-15T13:17:30.581225+00:00"
+    },
+    {
+      "gen": 27,
+      "topic": "last-slice-cake-courtroom",
+      "score": 8.8,
+      "note": "Passed baseline comedy check.",
+      "at": "2026-12-16T13:19:27.082117+00:00"
     }
   ]
 }
