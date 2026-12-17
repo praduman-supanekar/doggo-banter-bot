@@ -148,10 +148,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 212,
+    "views": 215,
     "likes": 5,
     "comments": 2,
-    "score": 322
+    "score": 325
   },
   {
     "video_id": "D0CgBmAB83k",
@@ -360,10 +360,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 412,
+    "views": 414,
     "likes": 5,
     "comments": 1,
-    "score": 497
+    "score": 499
   },
   {
     "video_id": "osTN0c4xWtI",
@@ -381,10 +381,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 560,
+    "views": 561,
     "likes": 2,
     "comments": 1,
-    "score": 609
+    "score": 610
   },
   {
     "video_id": "yzA9XwBG0tI",
@@ -445,10 +445,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 668,
+    "views": 669,
     "likes": 10,
     "comments": 1,
-    "score": 813
+    "score": 814
   },
   {
     "video_id": "vL67FUyujlQ",
@@ -466,10 +466,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 100,
+    "views": 103,
     "likes": 1,
     "comments": 1,
-    "score": 137
+    "score": 140
   },
   {
     "video_id": "vJwnMnVwFFc",
@@ -487,10 +487,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 238,
+    "views": 248,
     "likes": 4,
     "comments": 1,
-    "score": 311
+    "score": 321
   },
   {
     "video_id": "FIiqdFQ0gYY",
@@ -505,6 +505,27 @@
     "manager_scores": {
       "comedy": 8.8,
       "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 799,
+    "likes": 12,
+    "comments": 1,
+    "score": 968
+  },
+  {
+    "video_id": "2WNN5svLTRk",
+    "url": "https://www.youtube.com/shorts/2WNN5svLTRk",
+    "topic": "terrible_dad_joke_roast_battle_2026",
+    "title": "Dad Joke Duel Gone Wrong 😂 #Shorts",
+    "pillar": "savage_bad_jokes",
+    "voice_pair": "aria_eric_sarcastic",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-17T13:32:07.842113+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 4.0,
       "video": 9.2
     },
     "metrics_status": "pending",

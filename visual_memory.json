@@ -1,13 +1,6 @@
 {
-  "generation": 27,
+  "generation": 28,
   "history": [
-    {
-      "gen": 2,
-      "topic": "countdown-chaos-besties",
-      "score": 8.8,
-      "note": "Passed baseline comedy check.",
-      "at": "2026-11-24T10:35:15.227749+00:00"
-    },
     {
       "gen": 3,
       "topic": "angelic_forgiveness_then_dark_twist",
@@ -182,6 +175,13 @@
       "score": 8.8,
       "note": "Passed baseline comedy check.",
       "at": "2026-12-16T13:19:27.082117+00:00"
+    },
+    {
+      "gen": 28,
+      "topic": "terrible_dad_joke_roast_battle_2026",
+      "score": 8.8,
+      "note": "Passed baseline comedy check.",
+      "at": "2026-12-17T13:19:57.576018+00:00"
     }
   ]
 }
