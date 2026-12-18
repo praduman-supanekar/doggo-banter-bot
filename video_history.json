@@ -466,10 +466,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 103,
+    "views": 104,
     "likes": 1,
     "comments": 1,
-    "score": 140
+    "score": 141
   },
   {
     "video_id": "vJwnMnVwFFc",
@@ -508,10 +508,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 799,
+    "views": 793,
     "likes": 12,
     "comments": 1,
-    "score": 968
+    "score": 962
   },
   {
     "video_id": "2WNN5svLTRk",
@@ -526,6 +526,27 @@
     "manager_scores": {
       "comedy": 8.8,
       "audio": 4.0,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 99,
+    "likes": 3,
+    "comments": 1,
+    "score": 160
+  },
+  {
+    "video_id": "7qVMWXM_Cvs",
+    "url": "https://www.youtube.com/shorts/7qVMWXM_Cvs",
+    "topic": "burnt-pasta-zoom-mishap",
+    "title": "When Pasta Burns & Zoom Calls Crash 😅 #Shorts",
+    "pillar": "unhinged_life_coach",
+    "voice_pair": "ava_brian_classic",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-18T13:31:08.723391+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
       "video": 9.2
     },
     "metrics_status": "pending",

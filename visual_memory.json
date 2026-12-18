@@ -1,13 +1,6 @@
 {
-  "generation": 28,
+  "generation": 29,
   "history": [
-    {
-      "gen": 3,
-      "topic": "angelic_forgiveness_then_dark_twist",
-      "score": 8.8,
-      "note": "Passed baseline comedy check.",
-      "at": "2026-11-25T01:25:38.172927+00:00"
-    },
     {
       "gen": 4,
       "topic": "infinite-pizza-or-cash-loop",
@@ -182,6 +175,13 @@
       "score": 8.8,
       "note": "Passed baseline comedy check.",
       "at": "2026-12-17T13:19:57.576018+00:00"
+    },
+    {
+      "gen": 29,
+      "topic": "burnt-pasta-zoom-mishap",
+      "score": 8.8,
+      "note": "Passed baseline comedy check.",
+      "at": "2026-12-18T13:18:58.454207+00:00"
     }
   ]
 }
