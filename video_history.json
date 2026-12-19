@@ -148,10 +148,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 215,
+    "views": 216,
     "likes": 5,
     "comments": 2,
-    "score": 325
+    "score": 326
   },
   {
     "video_id": "D0CgBmAB83k",
@@ -244,10 +244,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 857,
+    "views": 859,
     "likes": 13,
     "comments": 2,
-    "score": 1063
+    "score": 1065
   },
   {
     "video_id": "AOVVE2L0nTc",
@@ -508,10 +508,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 793,
+    "views": 797,
     "likes": 12,
     "comments": 1,
-    "score": 962
+    "score": 966
   },
   {
     "video_id": "2WNN5svLTRk",
@@ -529,10 +529,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 99,
-    "likes": 3,
+    "views": 129,
+    "likes": 4,
     "comments": 1,
-    "score": 160
+    "score": 202
   },
   {
     "video_id": "7qVMWXM_Cvs",
@@ -543,6 +543,27 @@
     "voice_pair": "ava_brian_classic",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-18T13:31:08.723391+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 40,
+    "likes": 0,
+    "comments": 1,
+    "score": 65
+  },
+  {
+    "video_id": "V10CNONlePw",
+    "url": "https://www.youtube.com/shorts/V10CNONlePw",
+    "topic": "wifi-basil-betrayal",
+    "title": "I offered a ride, then Wi‑Fi sabotage 😂 #Shorts",
+    "pillar": "petty_revenge_twist",
+    "voice_pair": "aria_eric_sarcastic",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-19T13:30:24.079803+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,

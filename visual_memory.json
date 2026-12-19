@@ -1,13 +1,6 @@
 {
-  "generation": 29,
+  "generation": 30,
   "history": [
-    {
-      "gen": 4,
-      "topic": "infinite-pizza-or-cash-loop",
-      "score": 8.8,
-      "note": "Passed baseline comedy check.",
-      "at": "2026-11-25T04:04:57.388468+00:00"
-    },
     {
       "gen": 5,
       "topic": "toxic_positive_therapy_disaster",
@@ -182,6 +175,13 @@
       "score": 8.8,
       "note": "Passed baseline comedy check.",
       "at": "2026-12-18T13:18:58.454207+00:00"
+    },
+    {
+      "gen": 30,
+      "topic": "wifi-basil-betrayal",
+      "score": 8.8,
+      "note": "Passed baseline comedy check.",
+      "at": "2026-12-19T13:18:13.437218+00:00"
     }
   ]
 }
