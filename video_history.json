@@ -423,10 +423,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 1018,
+    "views": 1019,
     "likes": 23,
     "comments": 1,
-    "score": 1319,
+    "score": 1320,
     "part2_done": true
   },
   {
@@ -529,10 +529,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 129,
+    "views": 131,
     "likes": 4,
     "comments": 1,
-    "score": 202
+    "score": 204
   },
   {
     "video_id": "7qVMWXM_Cvs",
@@ -564,6 +564,27 @@
     "voice_pair": "aria_eric_sarcastic",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-19T13:30:24.079803+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 240,
+    "likes": 10,
+    "comments": 1,
+    "score": 385
+  },
+  {
+    "video_id": "IAQZka5k3Oo",
+    "url": "https://www.youtube.com/shorts/IAQZka5k3Oo",
+    "topic": "alarm-sunrise-gym-trap",
+    "title": "Sunrise Alarm or Skip Gym? 😂 #Shorts",
+    "pillar": "circular_logic_trap",
+    "voice_pair": "ava_brian_classic",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-20T13:30:41.066414+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,

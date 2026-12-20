@@ -1,13 +1,6 @@
 {
-  "generation": 30,
+  "generation": 31,
   "history": [
-    {
-      "gen": 5,
-      "topic": "toxic_positive_therapy_disaster",
-      "score": 8.8,
-      "note": "Passed baseline comedy check.",
-      "at": "2026-11-25T13:43:45.055050+00:00"
-    },
     {
       "gen": 6,
       "topic": "cash_vs_wifi_loop",
@@ -182,6 +175,13 @@
       "score": 8.8,
       "note": "Passed baseline comedy check.",
       "at": "2026-12-19T13:18:13.437218+00:00"
+    },
+    {
+      "gen": 31,
+      "topic": "alarm-sunrise-gym-trap",
+      "score": 8.8,
+      "note": "Passed baseline comedy check.",
+      "at": "2026-12-20T13:18:31.318222+00:00"
     }
   ]
 }
