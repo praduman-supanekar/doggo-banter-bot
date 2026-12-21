@@ -32,10 +32,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 942,
+    "views": 943,
     "likes": 10,
     "comments": 0,
-    "score": 1062,
+    "score": 1063,
     "part2_done": true
   },
   {
@@ -529,10 +529,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 131,
+    "views": 132,
     "likes": 4,
     "comments": 1,
-    "score": 204
+    "score": 205
   },
   {
     "video_id": "7qVMWXM_Cvs",
@@ -571,10 +571,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 240,
-    "likes": 10,
+    "views": 281,
+    "likes": 11,
     "comments": 1,
-    "score": 385
+    "score": 438
   },
   {
     "video_id": "IAQZka5k3Oo",
@@ -585,6 +585,27 @@
     "voice_pair": "ava_brian_classic",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-20T13:30:41.066414+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 851,
+    "likes": 20,
+    "comments": 1,
+    "score": 1116
+  },
+  {
+    "video_id": "ZOA8bRYYazM",
+    "url": "https://www.youtube.com/shorts/ZOA8bRYYazM",
+    "topic": "read-receipt-revenge",
+    "title": "When Read Receipts Become a Warzone 😂 #Shorts",
+    "pillar": "petty_bestie_argument",
+    "voice_pair": "aria_eric_sarcastic",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-21T13:30:07.106222+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,
