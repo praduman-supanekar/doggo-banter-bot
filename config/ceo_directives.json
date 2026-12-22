@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-21T11:01:11Z",
+  "updated_utc": "2026-12-22T11:01:11Z",
   "channel": "DoggoLogic",
   "confidence": 0.9,
-  "confidence_reason": "28 videos baseline",
+  "confidence_reason": "29 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "LOW",
-  "latest_views": 851,
-  "avg_views": 472.6,
+  "latest_views": 144,
+  "avg_views": 461.7,
   "banned_topics": [
     "choose",
     "money"
@@ -27,16 +27,16 @@
     "top_outliers": [
       {
         "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen",
-        "views": 4311475,
-        "views_per_hour": 19960.5,
-        "outlier_multiplier": 35.99,
+        "views": 4395037,
+        "views_per_hour": 18312.7,
+        "outlier_multiplier": 36.67,
         "source_handle": "UCoUZAByK_-hHkJIbl9eBBew"
       },
       {
         "title": "Lord Dogity",
-        "views": 1723243,
-        "views_per_hour": 1365.9,
-        "outlier_multiplier": 14.38,
+        "views": 1734520,
+        "views_per_hour": 1349.2,
+        "outlier_multiplier": 14.47,
         "source_handle": "@RapidLiquid"
       }
     ],
