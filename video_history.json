@@ -52,10 +52,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 1321,
+    "views": 1322,
     "likes": 14,
     "comments": 7,
-    "score": 1664,
+    "score": 1665,
     "part2_done": true
   },
   {
@@ -244,10 +244,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 860,
+    "views": 861,
     "likes": 13,
     "comments": 2,
-    "score": 1066
+    "score": 1067
   },
   {
     "video_id": "AOVVE2L0nTc",
@@ -571,10 +571,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 279,
+    "views": 281,
     "likes": 11,
     "comments": 1,
-    "score": 436
+    "score": 438
   },
   {
     "video_id": "IAQZka5k3Oo",
@@ -592,10 +592,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 1000,
+    "views": 1003,
     "likes": 23,
     "comments": 1,
-    "score": 1301,
+    "score": 1304,
     "part2_done": true
   },
   {
@@ -614,10 +614,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 171,
+    "views": 172,
     "likes": 3,
     "comments": 1,
-    "score": 232
+    "score": 233
   },
   {
     "video_id": "rKJKwQvaTkw",
@@ -635,10 +635,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 132,
-    "likes": 2,
+    "views": 207,
+    "likes": 3,
     "comments": 1,
-    "score": 181
+    "score": 268
   },
   {
     "video_id": "zERq_41IBK8",
@@ -649,6 +649,27 @@
     "voice_pair": "jenny_guy_snappy",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-23T13:30:11.725645+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 118,
+    "likes": 2,
+    "comments": 1,
+    "score": 167
+  },
+  {
+    "video_id": "TR0s4hp1uQI",
+    "url": "https://www.youtube.com/shorts/TR0s4hp1uQI",
+    "topic": "airport-latte-cactus-trap",
+    "title": "Ride, Latte, Cactus? 😏 #Shorts",
+    "pillar": "petty_revenge_twist",
+    "voice_pair": "aria_eric_sarcastic",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-24T16:54:50.358337+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,
