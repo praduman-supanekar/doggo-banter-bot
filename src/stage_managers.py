@@ -70,7 +70,7 @@ def review_final_video_stage(video_path: Path, rendered_lines: list[dict[str, An
         pass
 
     if rendered_lines:
-        art_ok = sum(1 for l in rendered_lines if l.get("imageSrc"))
+        art_ok = sum(1 for l in rendered_lines if l.get("videoSrc") or l.get("imageSrc"))
         if art_ok / float(len(rendered_lines)) < 0.85:
             return {
                 "approved": False,
