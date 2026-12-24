@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Audio, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 
 export interface BanterLine {
   index: number;
@@ -10,6 +10,8 @@ export interface BanterLine {
   startSec: number;
   endSec: number;
   imageSrc?: string;
+  videoSrc?: string;
+  clipStartSec?: number;
 }
 
 export interface BanterProps {
@@ -53,9 +55,9 @@ export const BanterShort: React.FC<BanterProps> = ({ audioUrl, brandTag, lines }
       imageSrc: "",
     };
 
-  const localFrame = Math.max(0, frame - Math.floor(active.startSec * fps));
+  const activeStartFrame = Math.max(0, Math.floor(active.startSec * fps));
+  const localFrame = Math.max(0, frame - activeStartFrame);
   const pop = spring({ frame: localFrame, fps, config: { damping: 14, stiffness: 210 } });
-  // Phase 2: Subtle 3-second visual punch-in bump
   const punchFrame = Math.round(fps * 3.0);
   const punch = interpolate(frame, [punchFrame - 4, punchFrame, punchFrame + 10], [0, 0.035, 0.0], {
     extrapolateLeft: "clamp",
@@ -79,7 +81,21 @@ export const BanterShort: React.FC<BanterProps> = ({ audioUrl, brandTag, lines }
           borderRadius: theme.radius,
         }}
       >
-        {active.imageSrc ? (
+        {active.videoSrc ? (
+          <Sequence key={active.index} from={activeStartFrame} layout="none">
+            <OffthreadVideo
+              src={staticFile(active.videoSrc)}
+              startFrom={Math.max(0, Math.floor((active.clipStartSec || 0) * fps))}
+              muted
+              style={{
+                width: "100%",
+                height: "100%",
+                objectFit: "cover",
+                transform: `scale(${scale})`,
+              }}
+            />
+          </Sequence>
+        ) : active.imageSrc ? (
           <Img
             src={staticFile(active.imageSrc)}
             style={{
