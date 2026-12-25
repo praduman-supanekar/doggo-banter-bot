@@ -1,13 +1,6 @@
 {
-  "generation": 35,
+  "generation": 36,
   "history": [
-    {
-      "gen": 10,
-      "topic": "angelic_forgiveness_petty_twist",
-      "score": 8.8,
-      "note": "Passed baseline comedy check.",
-      "at": "2026-11-29T14:20:20.900090+00:00"
-    },
     {
       "gen": 11,
       "topic": "ai_therapist_grows_up",
@@ -182,6 +175,13 @@
       "score": 8.8,
       "note": "Passed baseline comedy check.",
       "at": "2026-12-24T16:42:41.861215+00:00"
+    },
+    {
+      "gen": 36,
+      "topic": "seat-stealing-spectacle",
+      "score": 8.8,
+      "note": "Passed baseline comedy check.",
+      "at": "2026-12-25T13:19:41.973377+00:00"
     }
   ]
 }

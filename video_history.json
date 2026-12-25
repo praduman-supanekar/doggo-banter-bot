@@ -186,10 +186,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 53,
+    "views": 54,
     "likes": 1,
     "comments": 1,
-    "score": 90
+    "score": 91
   },
   {
     "video_id": "6Cs_C3q5W7c",
@@ -381,10 +381,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 561,
+    "views": 562,
     "likes": 2,
     "comments": 1,
-    "score": 610
+    "score": 611
   },
   {
     "video_id": "yzA9XwBG0tI",
@@ -614,10 +614,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 172,
+    "views": 173,
     "likes": 3,
     "comments": 1,
-    "score": 233
+    "score": 234
   },
   {
     "video_id": "rKJKwQvaTkw",
@@ -635,10 +635,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 207,
+    "views": 210,
     "likes": 3,
     "comments": 1,
-    "score": 268
+    "score": 271
   },
   {
     "video_id": "zERq_41IBK8",
@@ -656,10 +656,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 118,
+    "views": 121,
     "likes": 2,
     "comments": 1,
-    "score": 167
+    "score": 170
   },
   {
     "video_id": "TR0s4hp1uQI",
@@ -670,6 +670,27 @@
     "voice_pair": "aria_eric_sarcastic",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-24T16:54:50.358337+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 738,
+    "likes": 22,
+    "comments": 1,
+    "score": 1027
+  },
+  {
+    "video_id": "2TJ7gonaGZQ",
+    "url": "https://www.youtube.com/shorts/2TJ7gonaGZQ",
+    "topic": "seat-stealing-spectacle",
+    "title": "When You Steal My Seat 😤 #Shorts",
+    "pillar": "petty_bestie_argument",
+    "voice_pair": "ava_brian_classic",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-25T13:31:52.249603+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,
