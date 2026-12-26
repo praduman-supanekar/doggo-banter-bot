@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-25T11:01:06Z",
+  "updated_utc": "2026-12-26T11:00:59Z",
   "channel": "DoggoLogic",
   "confidence": 0.9,
-  "confidence_reason": "32 videos baseline",
+  "confidence_reason": "33 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "LOW",
-  "latest_views": 737,
-  "avg_views": 453.3,
+  "latest_views": 86,
+  "avg_views": 446.1,
   "banned_topics": [
     "choose",
     "money"
@@ -27,16 +27,16 @@
     "top_outliers": [
       {
         "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen",
-        "views": 4769877,
-        "views_per_hour": 15288.1,
-        "outlier_multiplier": 44.48,
+        "views": 4833914,
+        "views_per_hour": 14386.6,
+        "outlier_multiplier": 44.95,
         "source_handle": "UCoUZAByK_-hHkJIbl9eBBew"
       },
       {
         "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-        "views": 1577649,
-        "views_per_hour": 2066.3,
-        "outlier_multiplier": 14.71,
+        "views": 1586081,
+        "views_per_hour": 2014.1,
+        "outlier_multiplier": 14.75,
         "source_handle": "@TuckerBudzyn"
       }
     ],
