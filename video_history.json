@@ -13,10 +13,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 418,
+    "views": 419,
     "likes": 6,
     "comments": 0,
-    "score": 490
+    "score": 491
   },
   {
     "video_id": "8qS9WJp2bKY",
@@ -360,10 +360,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 414,
+    "views": 415,
     "likes": 5,
     "comments": 1,
-    "score": 499
+    "score": 500
   },
   {
     "video_id": "osTN0c4xWtI",
@@ -635,10 +635,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 210,
+    "views": 209,
     "likes": 3,
     "comments": 1,
-    "score": 271
+    "score": 270
   },
   {
     "video_id": "zERq_41IBK8",
@@ -656,10 +656,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 121,
+    "views": 128,
     "likes": 2,
     "comments": 1,
-    "score": 170
+    "score": 177
   },
   {
     "video_id": "TR0s4hp1uQI",
@@ -677,10 +677,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 738,
+    "views": 732,
     "likes": 22,
     "comments": 1,
-    "score": 1027
+    "score": 1021
   },
   {
     "video_id": "2TJ7gonaGZQ",
@@ -691,6 +691,27 @@
     "voice_pair": "ava_brian_classic",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-25T13:31:52.249603+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 98,
+    "likes": 2,
+    "comments": 1,
+    "score": 147
+  },
+  {
+    "video_id": "ttBYBGIykAc",
+    "url": "https://www.youtube.com/shorts/ttBYBGIykAc",
+    "topic": "netflix-password-loop",
+    "title": "Netflix Password Loop 😂 #Shorts",
+    "pillar": "circular_logic_trap",
+    "voice_pair": "aria_eric_sarcastic",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-26T13:31:44.961090+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,
