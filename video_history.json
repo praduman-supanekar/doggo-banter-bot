@@ -360,10 +360,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 415,
+    "views": 418,
     "likes": 5,
     "comments": 1,
-    "score": 500
+    "score": 503
   },
   {
     "video_id": "osTN0c4xWtI",
@@ -656,10 +656,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 128,
+    "views": 127,
     "likes": 2,
     "comments": 1,
-    "score": 177
+    "score": 176
   },
   {
     "video_id": "TR0s4hp1uQI",
@@ -677,10 +677,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 732,
+    "views": 734,
     "likes": 22,
     "comments": 1,
-    "score": 1021
+    "score": 1023
   },
   {
     "video_id": "2TJ7gonaGZQ",
@@ -698,10 +698,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 98,
-    "likes": 2,
+    "views": 106,
+    "likes": 3,
     "comments": 1,
-    "score": 147
+    "score": 167
   },
   {
     "video_id": "ttBYBGIykAc",
@@ -712,6 +712,27 @@
     "voice_pair": "aria_eric_sarcastic",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-26T13:31:44.961090+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 213,
+    "likes": 2,
+    "comments": 1,
+    "score": 262
+  },
+  {
+    "video_id": "H9lXfOcFl18",
+    "url": "https://www.youtube.com/shorts/H9lXfOcFl18",
+    "topic": "pizza-roast-battle",
+    "title": "Pizza‑Hungry Roast Battle 🍕🤪 #Shorts",
+    "pillar": "savage_bad_jokes",
+    "voice_pair": "jenny_guy_snappy",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-27T13:30:01.492659+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,

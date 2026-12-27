@@ -1,13 +1,6 @@
 {
-  "generation": 37,
+  "generation": 38,
   "history": [
-    {
-      "gen": 12,
-      "topic": "friendship_either_or_meme",
-      "score": 8.8,
-      "note": "Passed baseline comedy check.",
-      "at": "2026-12-01T15:35:27.745939+00:00"
-    },
     {
       "gen": 13,
       "topic": "money-or-friends-loop",
@@ -182,6 +175,13 @@
       "score": 8.8,
       "note": "Passed baseline comedy check.",
       "at": "2026-12-26T13:19:34.630737+00:00"
+    },
+    {
+      "gen": 38,
+      "topic": "pizza-roast-battle",
+      "score": 8.8,
+      "note": "Passed baseline comedy check.",
+      "at": "2026-12-27T13:17:51.864732+00:00"
     }
   ]
 }
