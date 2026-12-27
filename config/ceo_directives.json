@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-26T11:00:59Z",
+  "updated_utc": "2026-12-27T11:01:06Z",
   "channel": "DoggoLogic",
   "confidence": 0.9,
-  "confidence_reason": "33 videos baseline",
+  "confidence_reason": "34 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "LOW",
-  "latest_views": 86,
-  "avg_views": 446.1,
+  "latest_views": 196,
+  "avg_views": 438.9,
   "banned_topics": [
     "choose",
     "money"
@@ -20,23 +20,23 @@
     "CEO Watchdog: 2 near-duplicate title pairs detected — rotate pillar, hook structure & visual style.",
     "CEO Watchdog: Stop repeating overused terms (money, choose) seen in >=3 of last 10 uploads."
   ],
-  "radar_hint": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen",
+  "radar_hint": "GAJRA WALA || FULL VIDEO || SHIBA || SHABNAM || PALU || NIRMALA || NEW SANTALI VIDEO 2026 - 2027",
   "radar_opportunity": {
     "niche_label": "Funny Dog Banter & Pet POV",
-    "recommended_angle": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen",
+    "recommended_angle": "GAJRA WALA || FULL VIDEO || SHIBA || SHABNAM || PALU || NIRMALA || NEW SANTALI VIDEO 2026 - 2027",
     "top_outliers": [
       {
-        "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen",
-        "views": 4833914,
-        "views_per_hour": 14386.6,
-        "outlier_multiplier": 44.95,
-        "source_handle": "UCoUZAByK_-hHkJIbl9eBBew"
+        "title": "GAJRA WALA || FULL VIDEO || SHIBA || SHABNAM || PALU || NIRMALA || NEW SANTALI VIDEO 2026 - 2027",
+        "views": 1806994,
+        "views_per_hour": 2847.9,
+        "outlier_multiplier": 74.42,
+        "source_handle": "UCtFe9IQ-0Cqurj2uhUZeKkg"
       },
       {
         "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-        "views": 1586081,
-        "views_per_hour": 2014.1,
-        "outlier_multiplier": 14.75,
+        "views": 1593019,
+        "views_per_hour": 1963.1,
+        "outlier_multiplier": 65.61,
         "source_handle": "@TuckerBudzyn"
       }
     ],
