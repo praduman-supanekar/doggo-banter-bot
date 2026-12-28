@@ -529,10 +529,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 132,
+    "views": 135,
     "likes": 4,
     "comments": 1,
-    "score": 205
+    "score": 208
   },
   {
     "video_id": "7qVMWXM_Cvs",
@@ -677,10 +677,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 734,
+    "views": 739,
     "likes": 22,
     "comments": 1,
-    "score": 1023
+    "score": 1028
   },
   {
     "video_id": "2TJ7gonaGZQ",
@@ -698,10 +698,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 106,
+    "views": 113,
     "likes": 3,
     "comments": 1,
-    "score": 167
+    "score": 174
   },
   {
     "video_id": "ttBYBGIykAc",
@@ -719,10 +719,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 213,
+    "views": 232,
     "likes": 2,
     "comments": 1,
-    "score": 262
+    "score": 281
   },
   {
     "video_id": "H9lXfOcFl18",
@@ -733,6 +733,27 @@
     "voice_pair": "jenny_guy_snappy",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-27T13:30:01.492659+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 312,
+    "likes": 1,
+    "comments": 1,
+    "score": 349
+  },
+  {
+    "video_id": "FDIUqmcnEog",
+    "url": "https://www.youtube.com/shorts/FDIUqmcnEog",
+    "topic": "disaster-summit-coach",
+    "title": "Disaster Summit Coach 🤯 #Shorts",
+    "pillar": "unhinged_life_coach",
+    "voice_pair": "ava_brian_classic",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-28T13:31:40.218939+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,

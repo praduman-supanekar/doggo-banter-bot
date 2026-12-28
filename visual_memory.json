@@ -1,13 +1,6 @@
 {
-  "generation": 38,
+  "generation": 39,
   "history": [
-    {
-      "gen": 13,
-      "topic": "money-or-friends-loop",
-      "score": 8.8,
-      "note": "Passed baseline comedy check.",
-      "at": "2026-12-02T15:33:38.805637+00:00"
-    },
     {
       "gen": 14,
       "topic": "friendship-or-funds-loop",
@@ -182,6 +175,13 @@
       "score": 8.8,
       "note": "Passed baseline comedy check.",
       "at": "2026-12-27T13:17:51.864732+00:00"
+    },
+    {
+      "gen": 39,
+      "topic": "disaster-summit-coach",
+      "score": 8.8,
+      "note": "Passed baseline comedy check.",
+      "at": "2026-12-28T13:19:31.163947+00:00"
     }
   ]
 }
