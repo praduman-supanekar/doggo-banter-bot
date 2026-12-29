@@ -381,10 +381,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 562,
+    "views": 563,
     "likes": 2,
     "comments": 1,
-    "score": 611
+    "score": 612
   },
   {
     "video_id": "yzA9XwBG0tI",
@@ -614,10 +614,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 173,
+    "views": 174,
     "likes": 3,
     "comments": 1,
-    "score": 234
+    "score": 235
   },
   {
     "video_id": "rKJKwQvaTkw",
@@ -719,10 +719,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 232,
+    "views": 233,
     "likes": 2,
     "comments": 1,
-    "score": 281
+    "score": 282
   },
   {
     "video_id": "H9lXfOcFl18",
@@ -740,10 +740,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 312,
-    "likes": 1,
+    "views": 476,
+    "likes": 3,
     "comments": 1,
-    "score": 349
+    "score": 537
   },
   {
     "video_id": "FDIUqmcnEog",
@@ -754,6 +754,27 @@
     "voice_pair": "ava_brian_classic",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-28T13:31:40.218939+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 376,
+    "likes": 18,
+    "comments": 1,
+    "score": 617
+  },
+  {
+    "video_id": "iX8Kzewvc94",
+    "url": "https://www.youtube.com/shorts/iX8Kzewvc94",
+    "topic": "wifi-ride-epic-plot",
+    "title": "I’ll Share My Wi‑Fi… Then Watch 😈 #Shorts",
+    "pillar": "petty_revenge_twist",
+    "voice_pair": "aria_eric_sarcastic",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-29T13:31:22.075684+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,
