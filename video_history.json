@@ -205,10 +205,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 282,
+    "views": 283,
     "likes": 3,
     "comments": 3,
-    "score": 393
+    "score": 394
   },
   {
     "video_id": "m9JLel_owoo",
@@ -360,10 +360,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 418,
+    "views": 419,
     "likes": 5,
     "comments": 1,
-    "score": 503
+    "score": 504
   },
   {
     "video_id": "osTN0c4xWtI",
@@ -381,10 +381,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 563,
+    "views": 564,
     "likes": 2,
     "comments": 1,
-    "score": 612
+    "score": 613
   },
   {
     "video_id": "yzA9XwBG0tI",
@@ -719,10 +719,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 233,
+    "views": 232,
     "likes": 2,
     "comments": 1,
-    "score": 282
+    "score": 281
   },
   {
     "video_id": "H9lXfOcFl18",
@@ -740,10 +740,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 476,
+    "views": 503,
     "likes": 3,
     "comments": 1,
-    "score": 537
+    "score": 564
   },
   {
     "video_id": "FDIUqmcnEog",
@@ -761,10 +761,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 376,
+    "views": 395,
     "likes": 18,
     "comments": 1,
-    "score": 617
+    "score": 636
   },
   {
     "video_id": "iX8Kzewvc94",
@@ -775,6 +775,27 @@
     "voice_pair": "aria_eric_sarcastic",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-29T13:31:22.075684+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 42,
+    "likes": 1,
+    "comments": 1,
+    "score": 79
+  },
+  {
+    "video_id": "QgvOWrlg1qg",
+    "url": "https://www.youtube.com/shorts/QgvOWrlg1qg",
+    "topic": "game-or-series-trap",
+    "title": "Game or Series? 🤔 #Shorts",
+    "pillar": "circular_logic_trap",
+    "voice_pair": "ava_brian_classic",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-30T13:31:27.605905+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,

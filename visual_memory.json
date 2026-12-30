@@ -1,13 +1,6 @@
 {
-  "generation": 40,
+  "generation": 41,
   "history": [
-    {
-      "gen": 15,
-      "topic": "tape_charger_return_trap",
-      "score": 8.8,
-      "note": "Passed baseline comedy check.",
-      "at": "2026-12-04T13:18:17.976278+00:00"
-    },
     {
       "gen": 16,
       "topic": "hoodie-heist",
@@ -182,6 +175,13 @@
       "score": 8.8,
       "note": "Passed baseline comedy check.",
       "at": "2026-12-29T13:19:12.001196+00:00"
+    },
+    {
+      "gen": 41,
+      "topic": "game-or-series-trap",
+      "score": 8.8,
+      "note": "Passed baseline comedy check.",
+      "at": "2026-12-30T13:19:16.157615+00:00"
     }
   ]
 }
