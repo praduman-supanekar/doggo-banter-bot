@@ -148,10 +148,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 217,
+    "views": 220,
     "likes": 5,
     "comments": 2,
-    "score": 327
+    "score": 330
   },
   {
     "video_id": "D0CgBmAB83k",
@@ -740,10 +740,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 503,
+    "views": 502,
     "likes": 3,
     "comments": 1,
-    "score": 564
+    "score": 563
   },
   {
     "video_id": "FDIUqmcnEog",
@@ -782,10 +782,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 42,
+    "views": 43,
     "likes": 1,
     "comments": 1,
-    "score": 79
+    "score": 80
   },
   {
     "video_id": "QgvOWrlg1qg",
@@ -796,6 +796,27 @@
     "voice_pair": "ava_brian_classic",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2026-12-30T13:31:27.605905+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 834,
+    "likes": 17,
+    "comments": 1,
+    "score": 1063
+  },
+  {
+    "video_id": "y5lrbBzZEt4",
+    "url": "https://www.youtube.com/shorts/y5lrbBzZEt4",
+    "topic": "last-soda-sip-supreme",
+    "title": "Who stole the last soda? 😤 #Shorts",
+    "pillar": "petty_bestie_argument",
+    "voice_pair": "aria_eric_sarcastic",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2026-12-31T13:30:53.467501+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,
