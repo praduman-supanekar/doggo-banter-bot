@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-31T11:01:24Z",
+  "updated_utc": "2027-01-01T11:00:57Z",
   "channel": "DoggoLogic",
   "confidence": 0.9,
-  "confidence_reason": "38 videos baseline",
+  "confidence_reason": "39 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "LOW",
-  "latest_views": 822,
-  "avg_views": 419.9,
+  "latest_views": 25,
+  "avg_views": 431.1,
   "banned_topics": [
     "choose",
     "money"
@@ -20,23 +20,23 @@
     "CEO Watchdog: 2 near-duplicate title pairs detected — rotate pillar, hook structure & visual style.",
     "CEO Watchdog: Stop repeating overused terms (money, choose) seen in >=3 of last 10 uploads."
   ],
-  "radar_hint": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen",
+  "radar_hint": "ダイエットで太った柴犬w",
   "radar_opportunity": {
     "niche_label": "Funny Dog Banter & Pet POV",
-    "recommended_angle": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen",
+    "recommended_angle": "ダイエットで太った柴犬w",
     "top_outliers": [
       {
-        "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen",
-        "views": 5057450,
-        "views_per_hour": 11090.9,
-        "outlier_multiplier": 42.07,
-        "source_handle": "UCoUZAByK_-hHkJIbl9eBBew"
+        "title": "ダイエットで太った柴犬w",
+        "views": 2502310,
+        "views_per_hour": 50551.7,
+        "outlier_multiplier": 102.64,
+        "source_handle": "UChJ_HjZ9ZSWiMXJUaRCWm-w"
       },
       {
         "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-        "views": 1621224,
-        "views_per_hour": 1786.5,
-        "outlier_multiplier": 13.49,
+        "views": 1625271,
+        "views_per_hour": 1744.8,
+        "outlier_multiplier": 66.66,
         "source_handle": "@TuckerBudzyn"
       }
     ],
