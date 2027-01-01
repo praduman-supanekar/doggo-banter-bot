@@ -1,13 +1,6 @@
 {
-  "generation": 42,
+  "generation": 43,
   "history": [
-    {
-      "gen": 17,
-      "topic": "fries-box-fridge",
-      "score": 8.8,
-      "note": "Passed baseline comedy check.",
-      "at": "2026-12-06T13:18:45.039902+00:00"
-    },
     {
       "gen": 18,
       "topic": "are-you-mad-15-times",
@@ -182,6 +175,13 @@
       "score": 8.8,
       "note": "Passed baseline comedy check.",
       "at": "2026-12-31T13:18:43.036378+00:00"
+    },
+    {
+      "gen": 43,
+      "topic": "game-or-series-roast-battle-part2",
+      "score": 8.8,
+      "note": "Passed baseline comedy check.",
+      "at": "2027-01-01T13:21:01.386528+00:00"
     }
   ]
 }
