@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2027-01-01T11:00:57Z",
+  "updated_utc": "2027-01-02T11:00:58Z",
   "channel": "DoggoLogic",
   "confidence": 0.9,
-  "confidence_reason": "39 videos baseline",
+  "confidence_reason": "40 videos baseline",
   "latest_verdict": "NORMAL",
-  "slop_risk": "LOW",
-  "latest_views": 25,
-  "avg_views": 431.1,
+  "slop_risk": "MEDIUM",
+  "latest_views": 40,
+  "avg_views": 421.5,
   "banned_topics": [
     "choose",
     "money"
@@ -20,23 +20,23 @@
     "CEO Watchdog: 2 near-duplicate title pairs detected — rotate pillar, hook structure & visual style.",
     "CEO Watchdog: Stop repeating overused terms (money, choose) seen in >=3 of last 10 uploads."
   ],
-  "radar_hint": "ダイエットで太った柴犬w",
+  "radar_hint": "Always mind games with the meds #dogshorts #dogs #funnydogs",
   "radar_opportunity": {
     "niche_label": "Funny Dog Banter & Pet POV",
-    "recommended_angle": "ダイエットで太った柴犬w",
+    "recommended_angle": "Always mind games with the meds #dogshorts #dogs #funnydogs",
     "top_outliers": [
       {
-        "title": "ダイエットで太った柴犬w",
-        "views": 2502310,
-        "views_per_hour": 50551.7,
-        "outlier_multiplier": 102.64,
-        "source_handle": "UChJ_HjZ9ZSWiMXJUaRCWm-w"
+        "title": "Always mind games with the meds #dogshorts #dogs #funnydogs",
+        "views": 7640674,
+        "views_per_hour": 29963.4,
+        "outlier_multiplier": 55.65,
+        "source_handle": "UCURe1gIl40u6884rzcttlHQ"
       },
       {
         "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-        "views": 1625271,
-        "views_per_hour": 1744.8,
-        "outlier_multiplier": 66.66,
+        "views": 1628474,
+        "views_per_hour": 1704.3,
+        "outlier_multiplier": 11.86,
         "source_handle": "@TuckerBudzyn"
       }
     ],
