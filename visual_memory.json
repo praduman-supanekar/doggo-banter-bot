@@ -1,13 +1,6 @@
 {
-  "generation": 43,
+  "generation": 44,
   "history": [
-    {
-      "gen": 18,
-      "topic": "are-you-mad-15-times",
-      "score": 8.8,
-      "note": "Passed baseline comedy check.",
-      "at": "2026-12-07T13:17:53.972533+00:00"
-    },
     {
       "gen": 19,
       "topic": "thumbs_up_text_trap",
@@ -182,6 +175,13 @@
       "score": 8.8,
       "note": "Passed baseline comedy check.",
       "at": "2027-01-01T13:21:01.386528+00:00"
+    },
+    {
+      "gen": 44,
+      "topic": "coach-burnt-pasta-zoom-mishap-2",
+      "score": 8.8,
+      "note": "Passed baseline comedy check.",
+      "at": "2027-01-02T13:19:28.698369+00:00"
     }
   ]
 }

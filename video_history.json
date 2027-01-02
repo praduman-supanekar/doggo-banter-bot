@@ -381,10 +381,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 564,
+    "views": 565,
     "likes": 2,
     "comments": 1,
-    "score": 613
+    "score": 614
   },
   {
     "video_id": "yzA9XwBG0tI",
@@ -803,10 +803,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 838,
+    "views": 836,
     "likes": 17,
     "comments": 1,
-    "score": 1067,
+    "score": 1065,
     "part2_done": true
   },
   {
@@ -825,10 +825,10 @@
       "video": 9.2
     },
     "metrics_status": "live",
-    "views": 26,
+    "views": 30,
     "likes": 2,
     "comments": 1,
-    "score": 75
+    "score": 79
   },
   {
     "video_id": "c7qv52SvBZk",
@@ -839,6 +839,27 @@
     "voice_pair": "jenny_guy_snappy",
     "vision_slop_risk": "unknown",
     "uploaded_at": "2027-01-01T13:33:11.830527+00:00",
+    "privacy_status": "public",
+    "manager_scores": {
+      "comedy": 8.8,
+      "audio": 9.4,
+      "video": 9.2
+    },
+    "metrics_status": "live",
+    "views": 40,
+    "likes": 2,
+    "comments": 1,
+    "score": 89
+  },
+  {
+    "video_id": "AnPan4b_o3c",
+    "url": "https://www.youtube.com/shorts/AnPan4b_o3c",
+    "topic": "coach-burnt-pasta-zoom-mishap-2",
+    "title": "When My Coach Turns My Mess Into Motivation 😂 #Shorts",
+    "pillar": "unhinged_life_coach",
+    "voice_pair": "aria_eric_sarcastic",
+    "vision_slop_risk": "unknown",
+    "uploaded_at": "2027-01-02T13:31:38.100310+00:00",
     "privacy_status": "public",
     "manager_scores": {
       "comedy": 8.8,
